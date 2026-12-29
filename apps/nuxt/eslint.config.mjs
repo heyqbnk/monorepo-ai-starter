@@ -1,5 +1,6 @@
 // @ts-check
 import stylistic from '@stylistic/eslint-plugin';
+import antfu from 'eslint-plugin-antfu';
 import compat from 'eslint-plugin-compat';
 import esX from 'eslint-plugin-es-x';
 import perfectionist from 'eslint-plugin-perfectionist';
@@ -154,6 +155,15 @@ export default withNuxt(
       '@stylistic/type-named-tuple-spacing': 'error',
       '@stylistic/wrap-iife': ['error', 'inside'],
       '@stylistic/yield-star-spacing': ['error', { after: true, before: false }],
+    },
+  },
+  {
+    name: 'app/chaining',
+    plugins: { antfu },
+    rules: {
+      // A call chain is either on one line or has every call on its own line, never a mix.
+      // `@stylistic/newline-per-chained-call` can't do this: it only limits calls per line.
+      'antfu/consistent-chaining': 'error',
     },
   },
   {

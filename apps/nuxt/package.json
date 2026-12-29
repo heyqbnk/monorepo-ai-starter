@@ -27,6 +27,7 @@
     "@types/node": "^22.20.5",
     "browserslist-to-esbuild": "^2.1.1",
     "eslint": "^10.13.0",
+    "eslint-plugin-antfu": "^3.3.2",
     "eslint-plugin-compat": "^7.0.2",
     "eslint-plugin-es-x": "^10.1.0",
     "eslint-plugin-perfectionist": "^5.13.0",
