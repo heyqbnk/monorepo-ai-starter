@@ -55,11 +55,6 @@ export default defineNuxtConfig({
   ],
   css: ['~/assets/css/main.css'],
   devtools: { enabled: true },
-  experimental: {
-    // Disables loading `_payload.json` between navigations. The file is only useful
-    // with a server rendering pages on demand.
-    payloadExtraction: false,
-  },
   // Messages live in components (`useI18n({ messages })`), so there are no locale files.
   i18n: {
     defaultLocale: 'en',
