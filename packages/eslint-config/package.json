@@ -1,0 +1,27 @@
+{
+  "name": "@repo/eslint-config",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "dependencies": {
+    "@stylistic/eslint-plugin": "^6.1.1",
+    "eslint-plugin-antfu": "^3.3.2",
+    "eslint-plugin-compat": "^7.0.2",
+    "eslint-plugin-es-x": "^10.1.0",
+    "eslint-plugin-import-x": "^4.17.1",
+    "eslint-plugin-perfectionist": "^5.14.0",
+    "eslint-plugin-unicorn": "^81.0.2"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0"
+  },
+  "peerDependencies": {
+    "eslint": "^10.17.0"
+  }
+}

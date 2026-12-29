@@ -144,8 +144,8 @@ composables, stores, auto-imports). Nuxt сам регистрирует каж�
 
 ## Стили компонентов
 
-Часть правил ниже проверяют stylelint (`stylelint.config.mjs`) и eslint (`eslint.config.mjs`,
-запрет scoped CSS). Оба запускаются в `pnpm lint` (`pnpm lint:fix` — с автоисправлением). Если
+Часть правил ниже проверяют stylelint (`stylelint.config.mjs`) и eslint (запрет scoped CSS, общий
+конфиг `packages/eslint-config`). Оба запускаются в `pnpm lint` (`pnpm lint:fix` — с автоисправлением). Если
 без нарушения никак, отключи правило для строки и объясни причину после `--`:
 `/* stylelint-disable-next-line selector-nested-pattern -- <почему> */`. Без причины линтер не
 пропустит. Комментарии `//` работают только в SCSS: в `<style module="cn">` без `lang` и в
