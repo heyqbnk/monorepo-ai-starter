@@ -43,8 +43,6 @@ export default withNuxt(
     name: 'app/stylistic',
     plugins: { '@stylistic': stylistic },
     rules: {
-      '@stylistic/array-bracket-newline': ['error', 'consistent'],
-      '@stylistic/array-bracket-spacing': ['error', 'never'],
       '@stylistic/arrow-parens': ['error', 'as-needed'],
       '@stylistic/arrow-spacing': ['error', { after: true, before: true }],
       '@stylistic/block-spacing': ['error', 'always'],
@@ -56,9 +54,7 @@ export default withNuxt(
       '@stylistic/curly-newline': ['error', 'always'],
       '@stylistic/dot-location': ['error', 'property'],
       '@stylistic/eol-last': ['error', 'always'],
-      '@stylistic/function-call-argument-newline': ['error', 'consistent'],
       '@stylistic/function-call-spacing': ['error', 'never'],
-      '@stylistic/function-paren-newline': ['error', 'consistent'],
       '@stylistic/generator-star-spacing': ['error', { after: true, before: false }],
       '@stylistic/implicit-arrow-linebreak': ['error', 'beside'],
       '@stylistic/indent': ['error', 2],
@@ -73,6 +69,9 @@ export default withNuxt(
           { blankLine: 'always', next: 'method', prev: 'method' },
         ],
       }],
+      // Items inside any brackets are either all on one line or each on its own line. By default
+      // `{ a }` is padded with spaces, other brackets are not.
+      '@stylistic/list-style': ['error', { empty: 'never' }],
       '@stylistic/max-len': ['warn', {
         code: 100,
         ignoreComments: true,
@@ -110,12 +109,6 @@ export default withNuxt(
       '@stylistic/no-trailing-spaces': 'error',
       '@stylistic/no-whitespace-before-property': 'error',
       '@stylistic/nonblock-statement-body-position': ['error', 'beside'],
-      '@stylistic/object-curly-newline': ['error', {
-        consistent: true,
-        multiline: true,
-      }],
-      '@stylistic/object-curly-spacing': ['error', 'always'],
-      '@stylistic/object-property-newline': ['error', { allowAllPropertiesOnSameLine: true }],
       '@stylistic/one-var-declaration-per-line': ['error', 'always'],
       '@stylistic/operator-linebreak': ['error', 'before', {
         overrides: {

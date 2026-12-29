@@ -6,3 +6,7 @@ allowBuilds:
   esbuild: true
   "@parcel/watcher": false
   unrs-resolver: false
+
+permissions:
+  vue-router:
+    skills: true
